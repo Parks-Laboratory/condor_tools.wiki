@@ -1,1 +1,1 @@
-find . -type f -not -name "*.html"
+# # # find . -type f -not -name "*.html"
